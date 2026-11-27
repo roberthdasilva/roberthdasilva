@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-label="Cordel do Dev - Roberth da Silva">
+  <defs>
+  <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+  </filter>
+  <filter id="paper" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="9" result="t"/>
+    <feColorMatrix in="t" values="0 0 0 0 0.11  0 0 0 0 0.09  0 0 0 0 0.07  0 0 0 -1.1 0.75"/>
+  </filter>
+    <clipPath id="frame"><rect x="24" y="24" width="952" height="312"/></clipPath>
+    <style>
+      .raios { transform-origin: 165px 150px; animation: gira 60s linear infinite; }
+      @keyframes gira { to { transform: rotate(360deg); } }
+      .ave { animation: voa 22s linear infinite; }
+      .ave2 { animation: voa 22s linear infinite; animation-delay: -9s; }
+      @keyframes voa { from { transform: translate(-80px, 0); } to { transform: translate(1060px, -26px); } }
+      .asa { animation: bate .6s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+      @keyframes bate { to { transform: scaleY(.45); } }
+      .cursor { animation: pisca 1s steps(1) infinite; }
+      @keyframes pisca { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="1000" height="360" fill="#f3e9d2"/>
+  <rect width="1000" height="360" filter="url(#paper)" opacity=".55"/>
+
+  <g clip-path="url(#frame)" filter="url(#rough)">
+    <!-- sol -->
+    <g class="raios" fill="#1b1712"><path d="M232.7 143.9 L275.0 150.0 L232.7 156.1Z M230.7 167.4 L251.5 181.5 L226.6 178.9Z M220.8 188.9 L249.3 220.7 L213.0 198.2Z M204.2 205.6 L211.0 229.7 L193.6 211.7Z M182.8 215.6 L184.1 258.3 L170.7 217.8Z M159.3 217.8 L149.0 240.6 L147.2 215.6Z M136.4 211.7 L110.0 245.3 L125.8 205.6Z M117.0 198.2 L94.5 209.1 L109.2 188.9Z M103.4 178.9 L61.6 187.6 L99.3 167.4Z M97.3 156.1 L73.0 150.0 L97.3 143.9Z M99.3 132.6 L61.6 112.4 L103.4 121.1Z M109.2 111.1 L94.5 90.9 L117.0 101.8Z M125.8 94.4 L110.0 54.7 L136.4 88.3Z M147.2 84.4 L149.0 59.4 L159.3 82.2Z M170.7 82.2 L184.1 41.7 L182.8 84.4Z M193.6 88.3 L211.0 70.3 L204.2 94.4Z M213.0 101.8 L249.3 79.3 L220.8 111.1Z M226.6 121.1 L251.5 118.5 L230.7 132.6Z"/></g>
+    <circle cx="165" cy="150" r="58" fill="#b3261e"/>
+    <g stroke="#f3e9d2" stroke-width="2.2" opacity=".55" clip-path="circle(58px at 165px 150px)"><line x1="107" y1="110" x2="223" y2="110" /><line x1="107" y1="122" x2="223" y2="122" /><line x1="107" y1="134" x2="223" y2="134" /><line x1="107" y1="146" x2="223" y2="146" /><line x1="107" y1="158" x2="223" y2="158" /><line x1="107" y1="170" x2="223" y2="170" /><line x1="107" y1="182" x2="223" y2="182" /><line x1="107" y1="194" x2="223" y2="194" /></g>
+
+    <!-- aves -->
+    <g class="ave"><path class="asa" d="M0 70 q9 -9 18 0 q9 -9 18 0" stroke="#1b1712" stroke-width="3.2" fill="none"/></g>
+    <g class="ave2"><path class="asa" d="M0 96 q7 -7 14 0 q7 -7 14 0" stroke="#1b1712" stroke-width="2.6" fill="none"/></g>
+
+    <!-- mandacarus -->
+    
+    <g stroke="#1b1712" stroke-linecap="round" fill="none">
+      <path d="M860 204.5 H818.0 V141.79999999999998" stroke-width="22.0"/>
+      <path d="M860 179.8 H900.0 V115.19999999999999" stroke-width="22.0"/>
+      <line x1="860" y1="290" x2="860" y2="100" stroke-width="30.0"/>
+    </g>
+    <g stroke="#f3e9d2" stroke-width="1.6" stroke-dasharray="6.0 5.0"><line x1="853.0" y1="114.0" x2="853.0" y2="284" /><line x1="860.0" y1="114.0" x2="860.0" y2="284" /><line x1="867.0" y1="114.0" x2="867.0" y2="284" /></g>
+    
+    <g stroke="#1b1712" stroke-linecap="round" fill="none">
+      <path d="M318 246.4 H294.9 V217.36" stroke-width="12.100000000000001"/>
+      <path d="M318 234.96 H340.0 V205.04" stroke-width="12.100000000000001"/>
+      <line x1="318" y1="286" x2="318" y2="198" stroke-width="16.5"/>
+    </g>
+    <g stroke="#f3e9d2" stroke-width="0.8800000000000001" stroke-dasharray="3.3000000000000003 2.75"><line x1="314.15" y1="205.7" x2="314.15" y2="280" /><line x1="318.0" y1="205.7" x2="318.0" y2="280" /><line x1="321.85" y1="205.7" x2="321.85" y2="280" /></g>
+
+    <!-- serra -->
+    <path d="M24 292 Q120 248 250 278 T520 268 T790 276 T976 262 V336 H24Z" fill="#1b1712"/>
+    <g stroke="#f3e9d2" stroke-width="1.4" fill="none" stroke-dasharray="14 7" opacity=".7"><path d="M24 300 Q120 262 250 290 T520 280 T790 288 T976 274" /><path d="M24 309 Q120 271 250 299 T520 289 T790 297 T976 283" /><path d="M24 318 Q120 280 250 308 T520 298 T790 306 T976 292" /></g>
+  </g>
+
+  <!-- textos -->
+  <g filter="url(#rough)" text-anchor="middle">
+    <text x="560" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="7" fill="#b3261e" font-weight="700">✦ CORDEL DO DEV ✦</text>
+    <text x="560" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="900" fill="#1b1712" letter-spacing="3">ROBERTH</text>
+    <text x="560" y="212" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="900" fill="#1b1712" letter-spacing="6">DA SILVA</text>
+    <text x="560" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#1b1712">programador do sertão · Ouricuri, Pernambuco</text>
+  </g>
+  <text x="48" y="322" font-family="'Courier New', Consolas, monospace" font-size="14" fill="#f3e9d2">$ while (sertao.temSol()) { codar(); aprender(); }<tspan class="cursor" font-weight="700"> █</tspan></text>
+
+  <!-- moldura -->
+  <rect x="14" y="14" width="972" height="332" fill="none" stroke="#1b1712" stroke-width="6" filter="url(#rough)"/>
+  <rect x="24" y="24" width="952" height="312" fill="none" stroke="#1b1712" stroke-width="2"/>
+</svg>

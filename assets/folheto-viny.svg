@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 320" width="230" height="320" role="img" aria-label="VINY MARKETPLACE">
+  <defs>
+  <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+  </filter>
+  <filter id="paper" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="9" result="t"/>
+    <feColorMatrix in="t" values="0 0 0 0 0.11  0 0 0 0 0.09  0 0 0 0 0.07  0 0 0 -1.1 0.75"/>
+  </filter>
+    <style>
+      .balanca { transform-origin: 115px 22px; animation: vento 3.6s ease-in-out infinite alternate; animation-delay: -1.3s; }
+      @keyframes vento { from { transform: rotate(-2.6deg); } to { transform: rotate(2.6deg); } }
+    </style>
+  </defs>
+  <path d="M0 18 Q115 30 230 18" fill="none" stroke="#a0703c" stroke-width="2.6"/>
+  <g class="balanca">
+    <g filter="url(#rough)">
+      <rect x="22" y="34" width="186" height="278" fill="#f3e9d2" stroke="#1b1712" stroke-width="3"/>
+      <rect x="22" y="34" width="186" height="278" filter="url(#paper)" opacity=".5"/>
+      <rect x="32" y="44" width="166" height="258" fill="none" stroke="#1b1712" stroke-width="1.2"/>
+      <text x="115" y="70" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="4" font-weight="700" fill="#b3261e">FOLHETO Nº 02</text>
+      <rect x="44" y="84" width="142" height="128" fill="none" stroke="#1b1712" stroke-width="2"/>
+      <path d="M70 118 h16 l14 50 h44 l12 -36 h-64" fill="none" stroke="#1b1712" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="100" y="132" width="50" height="26" fill="#b3261e"/>
+      <circle cx="106" cy="182" r="8" fill="#1b1712"/><circle cx="140" cy="182" r="8" fill="#1b1712"/>
+      <text x="115" y="236" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="900" fill="#1b1712">VINY</text><text x="115" y="260" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="900" fill="#1b1712">MARKETPLACE</text>
+      <text x="115" y="298" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" fill="#1b1712">a gráfica da região</text>
+    </g>
+    <rect x="108" y="10" width="14" height="34" rx="3" fill="#8a5a2b" stroke="#1b1712" stroke-width="2"/>
+  </g>
+</svg>

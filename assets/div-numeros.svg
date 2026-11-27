@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 70" width="1000" height="70" role="img" aria-label="A COLHEITA">
+  <defs>
+  <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+  </filter>
+  <filter id="paper" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="9" result="t"/>
+    <feColorMatrix in="t" values="0 0 0 0 0.11  0 0 0 0 0.09  0 0 0 0 0.07  0 0 0 -1.1 0.75"/>
+  </filter></defs>
+  <g filter="url(#rough)">
+    <path d="M24 49 L36 54 L48 44 L60 54 L72 44 L84 54 L96 44 L108 54 L120 44 L132 54 L144 44 L156 54 L168 44 L180 54 L192 44 L204 54 L216 44 L228 54 L240 44 L252 54 L264 44 L276 54 L288 44 L300 54 L312 44 L324 54 L336 44 L348 54 L360 44 L372 54 L384 44 L396 54 L408 44 L420 54 L432 44 L444 54 L456 44 L468 54 L480 44 L492 54 L504 44 L516 54 L528 44 L540 54 L552 44 L564 54 L576 44 L588 54 L600 44 L612 54 L624 44 L636 54 L648 44 L660 54 L672 44 L684 54 L696 44 L708 54 L720 44 L732 54 L744 44 L756 54 L768 44 L780 54 L792 44 L804 54 L816 44 L828 54 L840 44 L852 54 L864 44 L876 54 L888 44 L900 54 L912 44 L924 54 L936 44 L948 54 L960 44 L976 49" fill="none" stroke="#b3261e" stroke-width="2.5"/>
+    <rect x="290.0" y="14" width="420" height="46" fill="#1b1712"/>
+    <rect x="296.0" y="20" width="408" height="34" fill="none" stroke="#f3e9d2" stroke-width="1.4"/>
+    <text x="500.0" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="900" letter-spacing="5" fill="#f3e9d2">A COLHEITA</text>
+    <path d="M268.0 37 l12 -10 l12 10 l-12 10z M708.0 37 l12 -10 l12 10 l-12 10z" fill="#b3261e"/>
+  </g>
+</svg>
