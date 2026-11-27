@@ -13,11 +13,11 @@
 *Faz sistema, faz site, faz app*<br/>
 *E faz tudo com muito amor.*
 
-*Se a gráfica precisa vender,*<br/>
-*Ele monta o marketplace;*<br/>
 *Se a oficina perde a ordem,*<br/>
-*Ele cria o que lhe satisfaz;*<br/>
-*Ideia parada no papel*<br/>
+*Ele cria um gestor capaz;*<br/>
+*Se a vaga tá difícil,*<br/>
+*Faz um copiloto sagaz;*<br/>
+*Ideia que mora no papel*<br/>
 *Com ele não fica pra trás.*
 
 </div>
@@ -36,7 +36,7 @@
 
 <p align="center"><img src="assets/div-folhetos.svg" width="100%" alt="Folhetos à venda" /></p>
 
-<p align="center"><a href="https://github.com/roberthdasilva/resolve-os"><img src="assets/folheto-resolve-os.svg" width="24%" alt="Resolve OS" /></a><a href="https://github.com/roberthdasilva/viny-marketplace"><img src="assets/folheto-viny.svg" width="24%" alt="Viny Marketplace" /></a><a href="https://github.com/roberthdasilva/lumine-clinique"><img src="assets/folheto-lumine.svg" width="24%" alt="Lumine Clinique" /></a><a href="https://github.com/roberthdasilva/organize-ai"><img src="assets/folheto-organize.svg" width="24%" alt="Organize AI" /></a></p>
+<p align="center"><a href="https://github.com/roberthdasilva/resolve-os"><img src="assets/folheto-resolve-os.svg" width="24%" alt="Resolve OS" /></a><a href="https://github.com/roberthdasilva/copiloto-de-vagas"><img src="assets/folheto-copiloto.svg" width="24%" alt="Copiloto de Vagas" /></a><a href="https://github.com/roberthdasilva/lumine-clinique"><img src="assets/folheto-lumine.svg" width="24%" alt="Lumine Clinique" /></a><a href="https://github.com/roberthdasilva/organize-ai"><img src="assets/folheto-organize.svg" width="24%" alt="Organize AI" /></a></p>
 
 <p align="center"><sub>Pendurados no varal, como na feira. Clique num folheto pra abrir.</sub></p>
 
